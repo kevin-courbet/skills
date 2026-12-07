@@ -36,6 +36,9 @@ On a dark theme, shadows are weak. [[dark-theme#surface-hierarchy]] gives the ru
 
 - Make the navigation frame darker than the content panel, in the light theme and in the dark theme. The content is the work, so it comes forward. The navigation stays behind it.
 - Make the content panel the lightest base surface. Do not put white controls on a gray panel. They look pasted on, and the panel looks dull.
+- Order the base surfaces by hierarchy, from dark to light: the page backdrop, the navigation frame, and the content panel. Raised and overlay surfaces are lighter again.
+- Give a list pane beside its detail pane the content surface. An example is an inbox list beside the open item. Separate the two panes with a border. A list pane that is lighter than the content inverts the hierarchy.
+- Show the selected row of that list pane with a surface step, and show hover with a smaller step. The steps go lighter on a dark theme and darker on a light theme.
 
 ## Inset And Raised Surfaces
 
