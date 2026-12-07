@@ -2,7 +2,7 @@
 id: visual-direction
 topic: process
 summary: Choose one clear aesthetic direction for a new product, a marketing page, or a content page, apply it inside the house rules, and keep the existing product system unless the user asks for a new direction.
-keywords: [visual direction, aesthetic direction, aesthetic, art direction, bold design, distinctive design, brand feel, look and feel, style, tone, mood, landing page design, marketing page, editorial, brutalist, minimal, maximalist, memorable, generic design]
+keywords: [visual direction, aesthetic direction, aesthetic, art direction, bold design, distinctive design, brand feel, look and feel, style, tone, mood, landing page design, marketing page, editorial, brutalist, minimal, maximalist, memorable, generic design, tasteful ai, indie hacker, oatmeal, terracotta, editorial serif]
 requires: [method]
 related: [project-context, ai-slop-test, signature-elements, font-selection, palettes, motion]
 ---
@@ -51,5 +51,7 @@ Write the answers in `DESIGN.md`. [[project-context#what-design-md-contains]] gi
 ## Do Not Repeat A Direction By Habit
 
 - Across separate projects, do not converge on the same font, palette, theme, or layout. Each direction comes from its context.
+- Do not replace generic purple templates with the predictable "indie-hacker" template: warm oatmeal paper (`#FBF9F5`), a high-contrast editorial serif paired with JetBrains Mono, terracotta or sage accents, and decorative `//` slashes on headings.
+- Match the visual language to the actual medium and problem domain.
 - Vary light and dark themes, fonts, and aesthetics between projects when the context permits it.
 - Test the result with [[ai-slop-test]].

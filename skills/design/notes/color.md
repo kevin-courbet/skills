@@ -2,7 +2,7 @@
 id: color
 topic: color
 summary: Build color by role with controlled shade scales, subtle neutrals, and an accent that keeps its force.
-keywords: [color, colour, color system, brand color, accent color, primary color, neutral, gray, grey, tinted neutrals, shade scale, palette structure, 60-30-10, oklch, hsl, hue, chroma, saturation, tint, color-mix, light-dark]
+keywords: [color, colour, color system, brand color, accent color, primary color, neutral, gray, grey, tinted neutrals, shade scale, palette structure, 60-30-10, oklch, hsl, hue, chroma, saturation, tint, color-mix, light-dark, gradient, aurora, purple gradient]
 requires: [semantic-tokens, contrast]
 related: [palettes, dark-theme, charts]
 ---
@@ -55,6 +55,7 @@ A complete system needs these roles:
 
 - Use the accent color sparingly, so that it keeps its visual force.
 - Limit brand color to actions, selection, focus, charts, and deliberate emphasis.
+- Prefer a flat solid color over a gradient when a solid color communicates the role clearly. Avoid unmotivated diagonal gradients and blurry background aurora blobs.
 - Use semantic colors for meaning, not decoration.
 - Reduce chroma on large colored surfaces. Keep stronger chroma for small, high-emphasis elements.
 - Verify each foreground and background pair. [[contrast]] gives the limits.

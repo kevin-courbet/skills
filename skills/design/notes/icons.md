@@ -2,7 +2,7 @@
 id: icons
 topic: components
 summary: Reuse the project icon set or else Lucide, render icons at equal width and height with currentColor, and keep them accessible and subordinate to labels.
-keywords: [icon, icons, icon size, icon library, lucide, lucide react, lucide-react, svg icon, icon button, icon only button, aria-hidden, icon font, sprite, feather icons]
+keywords: [icon, icons, icon size, icon library, lucide, lucide react, lucide-react, svg icon, icon button, icon only button, aria-hidden, icon font, sprite, feather icons, emoji, emojis]
 requires: [accessibility]
 related: [hierarchy, density, depth, sources]
 ---
@@ -61,6 +61,7 @@ When you copy SVG files from `lucide-static`, keep the complete license file tha
 
 ## Avoid
 
+- Never use emojis in UI controls, navigation items, headings, or feature bullets. Use the project icon set only when the icon adds clarity.
 - Do not add icons to every label or heading. A large icon with rounded corners above every heading adds no value and makes the page look like a template.
 - Do not use an unfamiliar icon without text where recognition matters.
 - Do not use different icons for the same action in one product.

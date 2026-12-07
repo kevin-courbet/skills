@@ -2,18 +2,18 @@
 id: edge-accents
 topic: layout
 summary: No contrasting strip on only the left or top edge of a card, notice, row, or navigation item, including the current navigation item.
-keywords: [fingernail, left border, left border on active nav item, accent bar, accent rail, stripe, edge accent, border-left, inset shadow, pseudo-element, active indicator, selected row border, callout border]
+keywords: [fingernail, card notch, pill tab, left border, left border on active nav item, accent bar, accent rail, stripe, edge accent, border-left, inset shadow, pseudo-element, active indicator, selected row border, callout border]
 requires: [hierarchy]
 related: [navigation, signature-elements, accessibility]
 ---
 
 # Edge Accents
 
-A "fingernail" accent is a contrasting strip on only the left edge or the top edge of an element. Do not use it.
+A "fingernail" accent is a contrasting strip, curved notch, or colored pill tab on only the left edge or the top edge of an element. Do not use it.
 
 ## The Rule
 
-- Do not put a contrasting strip on only the left or the top edge of a card, a notice, a navigation item, or a selected row.
+- Do not put a contrasting strip, curved notch, or colored pill tab on only the left or the top edge of a card, a notice, a navigation item, or a selected row.
 - The rule also prohibits the equivalents: a rail, a stripe, a pseudo-element, and an inset shadow.
 - The rule applies in light and dark themes.
 

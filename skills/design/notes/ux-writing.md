@@ -2,7 +2,7 @@
 id: ux-writing
 topic: content
 summary: Button labels with a verb and an object, error messages that say what happened and how to fix it, empty-state copy, voice and tone, one term for each concept, and copy that translates.
-keywords: [ux writing, microcopy, copy, button copy, button label, button text, cta text, error message, error copy, empty state copy, empty state text, voice, tone, terminology, wording, labels, alt text, link text, translation, localization, i18n, loading message, confirmation text]
+keywords: [ux writing, microcopy, copy, button copy, button label, button text, cta text, error message, error copy, empty state copy, empty state text, voice, tone, terminology, wording, labels, alt text, link text, translation, localization, i18n, loading message, confirmation text, context leakage, implementation leakage, marketing copy, hype copy, buzzwords, slogans, disabled button label]
 related: [form-errors, finishing-details, overlays, accessibility, loading-states]
 ---
 
@@ -26,6 +26,8 @@ For a destructive action, name the destruction:
 
 - "Delete" for a permanent action. "Remove" for an action that people can reverse.
 - Show the count: "Delete 5 items", not "Delete selected".
+
+Do not label a disabled button with an instruction, such as "Select items to import". Name the action on the button and show the requirement separately, or keep the button enabled when validation explains what is missing.
 
 ## Error Messages
 
@@ -86,9 +88,27 @@ Select one term and use it everywhere. Keep a glossary.
 ## Say It One Time
 
 - When the heading explains the content, do not add an introduction that repeats it.
-- When a button is clear, do not explain it again.
+- When a button is clear, do not add a hint beside it that restates the label. Write a specific button label, such as "Add a known value", and delete the extra sentence.
+- Keep sign-in and utility screens free of slogans and taglines.
 - Do not repeat information that people can already see.
 - Explain jargon, or do not use it.
+
+## No Implementation Leakage
+
+Write every string from the point of view of the user.
+
+- Never expose build tools, frameworks, prompt instructions, or executive briefs in user-facing copy (for example, "Built with Hugo", "Processed locally in your browser", or "One campus. One app.").
+- Describe the state of the user's task instead of internal server mechanics (avoid "Your upload is in the queue" or "Not processed yet").
+- Never turn raw database column or enum names into UI labels (for example, `relation: known` turned into "Save 3 contacts as known people").
+- Delete any banner, note, or subtitle that the user does not need to finish the task.
+
+## Plain Language
+
+Write literal, direct nouns and verbs that name what the user does.
+
+- Remove performative startup verbs and hype adjectives: "elevate", "supercharge", "unleash", "streamline", "empower", "unlock", "transform", "seamless", "intuitive", and "cutting-edge".
+- Remove empty tagline formulas and slogan stacks (for example, "Ready to unleash today's potential?").
+- Replace hype with the concrete task: write "Assign bugs, track progress, and ship updates" instead of "Supercharge your team velocity".
 
 ## Fields
 

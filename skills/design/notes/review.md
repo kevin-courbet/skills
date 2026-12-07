@@ -37,7 +37,7 @@ Report the findings about details in one Markdown table with the columns `Before
 
 - Are paragraph measure and line-height comfortable? [[typography]]
 - Does each label, count, and item of metadata have its own element, with no dot, bullet, or bar between separate entities? [[grouped-values]]
-- Are numbers easy to compare and statuses easy to interpret? [[dashboards]]
+- Are numbers easy to compare, and do status badges appear only for dynamic or non-default states without fake pulsing dots? [[dashboards#status]]
 - Does each table have its own surface, a quiet header band, and rules only between rows? [[tables#table-surfaces]]
 
 ## Forms
@@ -74,12 +74,13 @@ Report the findings about details in one Markdown table with the columns `Before
 
 ## Writing And Direction
 
-- Does each button say what it does, with a verb and an object? [[ux-writing#button-labels]]
+- Does each button name its action with a verb and an object, without instruction-labelled disabled buttons or redundant hints? [[ux-writing#button-labels]] [[ux-writing#say-it-one-time]]
 - Does each error say what happened and how to fix it? [[ux-writing#error-messages]]
 - Does each empty state explain the value and give an action? [[ux-writing#empty-states]]
 - Does each concept have one term across the product? [[ux-writing#one-term-for-each-concept]]
-- For a new product or a marketing page, does the design follow one clear direction? [[visual-direction]]
-- Does the interface pass the AI slop test, with no generated pattern left without a reason? [[ai-slop-test]]
+- Is user-facing copy free of implementation leakage, performative marketing verbs, and emojis in controls or headings? [[ux-writing#no-implementation-leakage]] [[ux-writing#plain-language]] [[icons#avoid]]
+- For a new product or a marketing page, does the design follow one clear direction matched to its domain? [[visual-direction]]
+- Does the interface pass the AI slop test, with every flourish motivated by state, hierarchy, or user action? [[ai-slop-test]]
 
 ## Small Screens And Density
 

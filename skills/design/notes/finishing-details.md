@@ -2,7 +2,7 @@
 id: finishing-details
 topic: layout
 summary: Images at their intended size, text that stays readable over images, empty states as first use, and decoration only after hierarchy works.
-keywords: [images, screenshots, image size, text over image, overlay, user uploaded images, avatar, empty state, blank state, first use, zero state, no items, no data, nothing to show, decoration, ornament, polish, finishing]
+keywords: [images, screenshots, image size, text over image, overlay, user uploaded images, avatar, empty state, blank state, first use, zero state, no items, no data, nothing to show, decoration, ornament, polish, finishing, motivated move, visual noise, unmotivated flourish]
 requires: [hierarchy]
 related: [signature-elements, depth, contrast]
 ---
@@ -27,5 +27,7 @@ Finishing details come after the structure works. Each detail must support the t
 ## Decoration
 
 - Add decorative accents only after the hierarchy works.
+- Every visual flourish, border, gradient, badge, and animation must orient the user, communicate state, or guide attention to a priority action.
+- Remove any element whose only purpose is to fill empty space or show off how the creator built it.
 - A border, a quote mark, an illustration, or a background detail must support the voice of the page.
-- A signature element from the domain is not decoration. [[signature-elements]] gives the rules.
+- A signature element from the domain is functional character. [[signature-elements]] gives the rules.

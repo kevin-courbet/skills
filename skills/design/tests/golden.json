@@ -52,7 +52,13 @@
     {"query": "button copy", "expect": ["ux-writing"]},
     {"query": "empty state copy", "expect": ["ux-writing"]},
     {"query": "DESIGN.md", "expect": ["project-context"]},
-    {"query": "component preview for a design proposal", "expect": ["proposal-previews"]}
+    {"query": "component preview for a design proposal", "expect": ["proposal-previews"]},
+    {"query": "pulsing status badge", "expect": ["dashboards", "ai-slop-test"]},
+    {"query": "monospace eyebrow label", "expect": ["font-selection", "ai-slop-test"]},
+    {"query": "context leakage in ui copy", "expect": ["ux-writing", "ai-slop-test"]},
+    {"query": "emojis in headings", "expect": ["icons", "ai-slop-test"]},
+    {"query": "oatmeal terracotta serif", "expect": ["visual-direction", "ai-slop-test"]},
+    {"query": "performative marketing copy", "expect": ["ux-writing", "ai-slop-test"]}
   ],
   "paraphrases": [
     {"query": "should this panel slide in or just show up", "expect": ["motion"]},
@@ -93,7 +99,11 @@
     {"query": "document who our users are for the assistant", "expect": ["project-context"]},
     {"query": "clickable preview of a change for my manager", "expect": ["proposal-previews"]},
     {"query": "show stakeholders a demo built from our real components", "expect": ["proposal-previews"]},
-    {"query": "how to preview a proposed UI before it ships", "expect": ["proposal-previews"]}
+    {"query": "how to preview a proposed UI before it ships", "expect": ["proposal-previews"]},
+    {"query": "should I put a pulsing green active badge on a user profile", "expect": ["dashboards", "ai-slop-test"]},
+    {"query": "tiny uppercase monospace label above every card title", "expect": ["font-selection", "ai-slop-test"]},
+    {"query": "UI copy mentioning the framework or backend queue", "expect": ["ux-writing", "ai-slop-test"]},
+    {"query": "rocket and sparkle icons next to nav links", "expect": ["icons", "ai-slop-test"]}
   ],
   "weak": [
     {"query": "kanban board columns"},

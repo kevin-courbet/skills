@@ -2,7 +2,7 @@
 id: font-selection
 topic: type
 summary: Select and pair typefaces for the reading task, the product tone, the languages, the performance budget, and the license.
-keywords: [font, fonts, typeface, how to pick a font, choose font, font pairing, distinctive font, inter alternative, overused fonts, system font stack, monospace, web font, woff2, font-display, font license, font loading, fallback font, layout shift, display font, serif, sans serif]
+keywords: [font, fonts, typeface, how to pick a font, choose font, font pairing, distinctive font, inter alternative, overused fonts, system font stack, monospace, monospace eyebrow, eyebrow label, tactical label, web font, woff2, font-display, font license, font loading, fallback font, layout shift, display font, serif, sans serif]
 requires: [typography]
 related: [sources]
 ---
@@ -47,7 +47,11 @@ Inter, Roboto, Open Sans, Lato, and Montserrat are everywhere. They are correct 
 | Open Sans | Source Sans 3, Nunito Sans, DM Sans |
 | An editorial or premium feel | Fraunces, Newsreader, Lora |
 
-Do not use a monospace font as a shortcut for a "technical" or "developer" look. Use monospace for code and for values that need fixed character widths.
+Do not use a monospace font as a shortcut for a "technical" or "developer" look. Use monospace for code, terminal output, serial numbers, and values that need fixed character widths.
+
+Do not put small, uppercase, wide-tracked monospace eyebrow labels or tactical prefixes above headings and cards, such as `01 // OVERVIEW` or `// SYSTEM STATUS`. When the heading names the section, remove the eyebrow.
+
+Use a high-contrast editorial serif paired with a monospace face only when the product domain is editorial or content-led. [[visual-direction#do-not-repeat-a-direction-by-habit]] gives the rule.
 
 ## Long-Form Content
 

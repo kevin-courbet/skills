@@ -30,6 +30,10 @@ The motion notes condense the design engineering skill of Emil Kowalski ([emilko
 
 [[motion-performance]] also condenses the `fixing-motion-performance` skill from ibelick ([ui-skills](https://github.com/ibelick/ui-skills)).
 
+## LLM UI Smells
+
+The motivated-move rule, UI smell taxonomy, and slop audit criteria condense [LLM UI Smells & How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) (birep) into [[ai-slop-test]], [[ux-writing]], [[dashboards]], [[icons]], [[font-selection]], [[visual-direction]], [[finishing-details]], [[edge-accents]], and [[color]].
+
 ## Dark Theme Sources
 
 [[dark-theme]] condenses these primary sources:
