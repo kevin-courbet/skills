@@ -1,10 +1,10 @@
 import * as stylex from "@stylexjs/stylex";
 
 /**
- * Raw status, overlay, and shadow values that every app shares. Components never
- * import this file. Semantic tokens in tokens.stylex.ts and the explicit themes in
- * themes.ts read from it. The app's own surfaces, text, borders, and accent live in
- * brand.stylex.ts, which the app owns.
+ * Raw scheme and status values that every app shares. Components never import this
+ * file. Semantic tokens in tokens.stylex.ts and the explicit themes in themes.ts
+ * read from it. The app's own surfaces, text, borders, shadow tint, and accent live
+ * in brand.stylex.ts, which the app owns.
  */
 export const lightPalette = stylex.defineConsts({
   scheme: "light",
@@ -20,12 +20,6 @@ export const lightPalette = stylex.defineConsts({
   info: "oklch(0.52 0.13 230)",
   infoMuted: "oklch(0.96 0.03 230)",
   infoBorder: "oklch(0.85 0.07 230)",
-  backdrop: "oklch(0.2 0.01 260 / 0.4)",
-  shadowSm: "0 1px 2px oklch(0 0 0 / 0.06)",
-  shadowMd: "0 2px 6px -1px oklch(0 0 0 / 0.1), 0 1px 2px oklch(0 0 0 / 0.06)",
-  shadowLg: "0 12px 32px -8px oklch(0 0 0 / 0.18), 0 2px 6px oklch(0 0 0 / 0.08)",
-  shadowXl: "0 28px 64px -18px oklch(0 0 0 / 0.3), 0 4px 12px oklch(0 0 0 / 0.08)",
-  shadowFrame: "0 1px 2px oklch(0 0 0 / 0.05)",
 });
 
 export const darkPalette = stylex.defineConsts({
@@ -42,12 +36,4 @@ export const darkPalette = stylex.defineConsts({
   info: "oklch(0.76 0.12 230)",
   infoMuted: "oklch(0.24 0.04 230)",
   infoBorder: "oklch(0.36 0.07 230)",
-  backdrop: "oklch(0 0 0 / 0.6)",
-  shadowSm: "0 1px 2px oklch(0 0 0 / 0.4)",
-  shadowMd: "0 2px 6px -1px oklch(0 0 0 / 0.5), 0 1px 2px oklch(0 0 0 / 0.4)",
-  // Several soft layers keep dark overlays separated without a hard halo.
-  shadowLg:
-    "0 4px 40px oklch(0 0 0 / 0.1), 0 3px 20px oklch(0 0 0 / 0.125), 0 3px 12px oklch(0 0 0 / 0.125), 0 2px 8px oklch(0 0 0 / 0.125), 0 1px 1px oklch(0 0 0 / 0.125)",
-  shadowXl: "0 32px 72px -18px oklch(0 0 0 / 0.6), 0 6px 16px oklch(0 0 0 / 0.35)",
-  shadowFrame: "0 0.5px 1px 1px oklch(0 0 0 / 0.3)",
 });

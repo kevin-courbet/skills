@@ -30,7 +30,7 @@ src/
     _app.tsx                   App. Navigation config, ChartProvider, AppShell.
     _app/...                   App. Pages. Set staticData.crumb for breadcrumbs.
   styles/                      kit. palette.stylex.ts, tokens.stylex.ts, themes.ts, category.ts, app.css
-  styles/brand.stylex.ts       App. Brand surfaces, text, borders, and accent for the two themes.
+  styles/brand.stylex.ts       App. Brand surfaces, text, borders, shadow tint, and accent for the two themes.
   components/                  kit. Only kit files. The folder of each file is its @layer.
     primitives/                kit. One control or one display element, such as Button, Select, and Sparkline.
     patterns/                  kit. A complete interaction for one task, such as DataTable, Kanban, and TrendChart.

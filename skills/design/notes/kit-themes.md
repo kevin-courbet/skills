@@ -31,5 +31,5 @@ The kit `AppDocument`, `ThemeSwitch`, and `src/styles/themes.ts` implement the t
 Dark values are not inverted light values. They follow [[dark-theme]]. The kit adds these values:
 
 - Dark neutrals keep their chroma near 0.003. Thus the frame, the panel, and the cards are neutral grey steps.
-- The lightness steps are `page` (L 0.13) < `inset` (0.158) < `frame` (0.195) < `raised` (0.205) < `subtle` and `overlay` (0.245).
+- The lightness steps are `frame` (L 0.13) < `inset` (0.145) < `page` (0.17) < `raised` (0.205) < `subtle` and `overlay` (0.245).
 - Each step stays visible without a border.

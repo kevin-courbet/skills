@@ -2,7 +2,7 @@
 id: depth
 topic: layout
 summary: Surfaces, borders, and one small elevation scale separate regions without decoration.
-keywords: [depth, elevation, shadow, drop shadow, box shadow, surface, raised, inset, border, borders, radius, corner radius, layering, z-index, z-index scale, stacking order, sidebar color, navigation surface, content panel, app shell]
+keywords: [depth, elevation, shadow, drop shadow, box shadow, tinted shadow, colored shadow, shadow tint, surface, raised, inset, border, borders, radius, corner radius, layering, z-index, z-index scale, stacking order, sidebar color, navigation surface, content panel, app shell]
 requires: [spacing]
 related: [dark-theme, color, finishing-details]
 ---
@@ -24,6 +24,7 @@ Separate regions with space and surfaces first. Add depth only when it explains 
 - Use larger, softer shadows for higher elevation. Use smaller, tighter shadows near the surface.
 - Consider a two-part shadow: one broad soft shadow and one short sharp shadow.
 - Change elevation for interaction only when it explains press, lift, or drag behavior.
+- Tint shadows toward the temperature of the surface behind them. Use a deep shade of the neutral or surface hue at low chroma. Pure black shadows look flat on tinted surfaces. Keep dark-theme shadows near black with a minimal cast. [[color#neutrals]] gives the neutral temperature rule.
 - Keep shadows subtle. If you clearly see a shadow, it is probably too strong.
 
 ## Stacking Order

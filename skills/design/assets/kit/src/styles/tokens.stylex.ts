@@ -43,16 +43,35 @@ export const color = stylex.defineVars({
   info: { default: lightPalette.info, [DARK]: darkPalette.info },
   infoMuted: { default: lightPalette.infoMuted, [DARK]: darkPalette.infoMuted },
   infoBorder: { default: lightPalette.infoBorder, [DARK]: darkPalette.infoBorder },
-  backdrop: { default: lightPalette.backdrop, [DARK]: darkPalette.backdrop },
+  backdrop: {
+    default: `color-mix(in oklab, ${lightBrand.shadow} 40%, transparent)`,
+    [DARK]: `color-mix(in oklab, ${darkBrand.shadow} 60%, transparent)`,
+  },
 });
 
 export const shadow = stylex.defineVars({
-  sm: { default: lightPalette.shadowSm, [DARK]: darkPalette.shadowSm },
-  md: { default: lightPalette.shadowMd, [DARK]: darkPalette.shadowMd },
-  lg: { default: lightPalette.shadowLg, [DARK]: darkPalette.shadowLg },
+  sm: {
+    default: `0 1px 2px color-mix(in oklab, ${lightBrand.shadow} 6%, transparent)`,
+    [DARK]: `0 1px 2px color-mix(in oklab, ${darkBrand.shadow} 40%, transparent)`,
+  },
+  md: {
+    default: `0 2px 6px -1px color-mix(in oklab, ${lightBrand.shadow} 10%, transparent), 0 1px 2px color-mix(in oklab, ${lightBrand.shadow} 6%, transparent)`,
+    [DARK]: `0 2px 6px -1px color-mix(in oklab, ${darkBrand.shadow} 50%, transparent), 0 1px 2px color-mix(in oklab, ${darkBrand.shadow} 40%, transparent)`,
+  },
+  lg: {
+    default: `0 12px 32px -8px color-mix(in oklab, ${lightBrand.shadow} 18%, transparent), 0 2px 6px color-mix(in oklab, ${lightBrand.shadow} 8%, transparent)`,
+    // Several soft layers keep dark overlays separated without a hard halo.
+    [DARK]: `0 4px 40px color-mix(in oklab, ${darkBrand.shadow} 10%, transparent), 0 3px 20px color-mix(in oklab, ${darkBrand.shadow} 12.5%, transparent), 0 3px 12px color-mix(in oklab, ${darkBrand.shadow} 12.5%, transparent), 0 2px 8px color-mix(in oklab, ${darkBrand.shadow} 12.5%, transparent), 0 1px 1px color-mix(in oklab, ${darkBrand.shadow} 12.5%, transparent)`,
+  },
   /** Floating surfaces above the page, such as an item being dragged or a docked panel. */
-  xl: { default: lightPalette.shadowXl, [DARK]: darkPalette.shadowXl },
-  frame: { default: lightPalette.shadowFrame, [DARK]: darkPalette.shadowFrame },
+  xl: {
+    default: `0 28px 64px -18px color-mix(in oklab, ${lightBrand.shadow} 30%, transparent), 0 4px 12px color-mix(in oklab, ${lightBrand.shadow} 8%, transparent)`,
+    [DARK]: `0 32px 72px -18px color-mix(in oklab, ${darkBrand.shadow} 60%, transparent), 0 6px 16px color-mix(in oklab, ${darkBrand.shadow} 35%, transparent)`,
+  },
+  frame: {
+    default: `0 1px 2px color-mix(in oklab, ${lightBrand.shadow} 5%, transparent)`,
+    [DARK]: `0 0.5px 1px 1px color-mix(in oklab, ${darkBrand.shadow} 30%, transparent)`,
+  },
 });
 
 export const font = stylex.defineVars({

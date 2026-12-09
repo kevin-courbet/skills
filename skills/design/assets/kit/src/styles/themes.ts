@@ -46,15 +46,15 @@ const lightColor = stylex.createTheme(color, {
   info: lightPalette.info,
   infoMuted: lightPalette.infoMuted,
   infoBorder: lightPalette.infoBorder,
-  backdrop: lightPalette.backdrop,
+  backdrop: `color-mix(in oklab, ${lightBrand.shadow} 40%, transparent)`,
 });
 
 const lightShadow = stylex.createTheme(shadow, {
-  sm: lightPalette.shadowSm,
-  md: lightPalette.shadowMd,
-  lg: lightPalette.shadowLg,
-  xl: lightPalette.shadowXl,
-  frame: lightPalette.shadowFrame,
+  sm: `0 1px 2px color-mix(in oklab, ${lightBrand.shadow} 6%, transparent)`,
+  md: `0 2px 6px -1px color-mix(in oklab, ${lightBrand.shadow} 10%, transparent), 0 1px 2px color-mix(in oklab, ${lightBrand.shadow} 6%, transparent)`,
+  lg: `0 12px 32px -8px color-mix(in oklab, ${lightBrand.shadow} 18%, transparent), 0 2px 6px color-mix(in oklab, ${lightBrand.shadow} 8%, transparent)`,
+  xl: `0 28px 64px -18px color-mix(in oklab, ${lightBrand.shadow} 30%, transparent), 0 4px 12px color-mix(in oklab, ${lightBrand.shadow} 8%, transparent)`,
+  frame: `0 1px 2px color-mix(in oklab, ${lightBrand.shadow} 5%, transparent)`,
 });
 
 export const lightTheme = [lightColor, lightShadow] as const;
@@ -97,15 +97,15 @@ const darkColor = stylex.createTheme(color, {
   info: darkPalette.info,
   infoMuted: darkPalette.infoMuted,
   infoBorder: darkPalette.infoBorder,
-  backdrop: darkPalette.backdrop,
+  backdrop: `color-mix(in oklab, ${darkBrand.shadow} 60%, transparent)`,
 });
 
 const darkShadow = stylex.createTheme(shadow, {
-  sm: darkPalette.shadowSm,
-  md: darkPalette.shadowMd,
-  lg: darkPalette.shadowLg,
-  xl: darkPalette.shadowXl,
-  frame: darkPalette.shadowFrame,
+  sm: `0 1px 2px color-mix(in oklab, ${darkBrand.shadow} 40%, transparent)`,
+  md: `0 2px 6px -1px color-mix(in oklab, ${darkBrand.shadow} 50%, transparent), 0 1px 2px color-mix(in oklab, ${darkBrand.shadow} 40%, transparent)`,
+  lg: `0 4px 40px color-mix(in oklab, ${darkBrand.shadow} 10%, transparent), 0 3px 20px color-mix(in oklab, ${darkBrand.shadow} 12.5%, transparent), 0 3px 12px color-mix(in oklab, ${darkBrand.shadow} 12.5%, transparent), 0 2px 8px color-mix(in oklab, ${darkBrand.shadow} 12.5%, transparent), 0 1px 1px color-mix(in oklab, ${darkBrand.shadow} 12.5%, transparent)`,
+  xl: `0 32px 72px -18px color-mix(in oklab, ${darkBrand.shadow} 60%, transparent), 0 6px 16px color-mix(in oklab, ${darkBrand.shadow} 35%, transparent)`,
+  frame: `0 0.5px 1px 1px color-mix(in oklab, ${darkBrand.shadow} 30%, transparent)`,
 });
 
 export const darkTheme = [darkColor, darkShadow] as const;

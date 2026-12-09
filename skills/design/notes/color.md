@@ -2,7 +2,7 @@
 id: color
 topic: color
 summary: Build color by role with controlled shade scales, subtle neutrals, and an accent that keeps its force.
-keywords: [color, colour, color system, brand color, accent color, primary color, neutral, gray, grey, tinted neutrals, shade scale, palette structure, 60-30-10, oklch, hsl, hue, chroma, saturation, tint, color-mix, light-dark, gradient, aurora, purple gradient]
+keywords: [color, colour, color system, brand color, accent color, primary color, clickable color, interactive color, neutral, gray, grey, tinted neutrals, shade scale, palette structure, 60-30-10, oklch, hsl, hue, chroma, saturation, tint, simultaneous contrast, judge in context, isolated swatches, color-mix, light-dark, gradient, aurora, purple gradient]
 requires: [semantic-tokens, contrast]
 related: [palettes, dark-theme, charts]
 ---
@@ -50,11 +50,12 @@ A complete system needs these roles:
 
 - Use the modern CSS color functions, such as `oklch()`, `color-mix()`, and `light-dark()`, when the project supports them.
 - On colored surfaces, derive secondary text from the surface hue. Do not use a muddy neutral gray.
+- Judge each color in place beside its neighboring surfaces and text. Surrounding colors shift perceived lightness and hue, so never approve a color from an isolated swatch.
 
 ## Accent And Semantic Color
 
 - Use the accent color sparingly, so that it keeps its visual force.
-- Limit brand color to actions, selection, focus, charts, and deliberate emphasis.
+- Reserve the interactive accent color for controls, links, selection, and focus. Keep that color off static headings and decorative icons, so people recognize what responds to input.
 - Prefer a flat solid color over a gradient when a solid color communicates the role clearly. Avoid unmotivated diagonal gradients and blurry background aurora blobs.
 - Use semantic colors for meaning, not decoration.
 - Reduce chroma on large colored surfaces. Keep stronger chroma for small, high-emphasis elements.

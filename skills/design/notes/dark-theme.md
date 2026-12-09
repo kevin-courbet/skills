@@ -16,7 +16,7 @@ Design a dark theme as a separate appearance of the same system. Do not invert t
 1. Keep the product hierarchy, brand identity, and component behavior.
 2. Identify the page base, grouped regions, raised surfaces, controls, overlays, and status roles.
 3. Audit direct colors, alpha utilities, gradients, images, shadows, and third-party content.
-4. Compare complete representative screens in both themes. Do not approve a palette from isolated swatches.
+4. Compare complete representative screens in both themes. [[color#color-space-and-hue]] explains why isolated swatches mislead.
 
 If the product has a dark theme, use it and apply this note to it. If the product has no dark theme, use Graphite. [[graphite]] gives the tokens.
 

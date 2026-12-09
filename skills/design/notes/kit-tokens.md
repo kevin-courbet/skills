@@ -15,10 +15,10 @@ Raw values are only in the token files. Components import `@/styles/tokens.style
 
 Two `stylex.defineConsts` files hold the raw values:
 
-- `src/styles/brand.stylex.ts` is an app file. It holds `lightBrand` and `darkBrand`: the frame, surface, text, border, and accent roles. The template of a use case has neutral grey with a blue accent. An app with its own brand colors changes these values. Run `design read kit-brand-colors`.
-- `src/styles/palette.stylex.ts` is a kit file. It holds `lightPalette` and `darkPalette`: `scheme`, the status triples, `backdrop`, and the shadows. These values are the same in each app, so a status looks the same in each app.
+- `src/styles/brand.stylex.ts` is an app file. It holds `lightBrand` and `darkBrand`: the frame, surface, text, border, shadow tint, and accent roles. The template of a use case has neutral grey with a blue accent. An app with its own brand colors changes these values. Run `design read kit-brand-colors`.
+- `src/styles/palette.stylex.ts` is a kit file. It holds `lightPalette` and `darkPalette`: `scheme` and the four status triples. These values are the same in each app, so a status looks the same in each app.
 
-`src/styles/tokens.stylex.ts` maps the two files to semantic roles with `stylex.defineVars`. It also holds the build-time constants with `stylex.defineConsts`.
+`src/styles/tokens.stylex.ts` maps the two files to semantic roles with `stylex.defineVars`. It derives `color.backdrop` and the `shadow` scale from `brand.stylex.ts`, so overlays and elevation match the brand temperature. It also holds the build-time constants with `stylex.defineConsts`.
 
 ## Color Roles
 
@@ -46,7 +46,7 @@ The order of the surfaces, from recessed to raised, is `frame`, `inset`, `page`,
 
 ## Other Token Groups
 
-- `shadow`: `sm`, `md`, `lg`, `xl` for a floating surface such as a dragged item or a docked panel, and `frame` for the content panel.
+- `shadow`: `sm`, `md`, `lg`, `xl` for a floating surface such as a dragged item or a docked panel, and `frame` for the content panel. Each step takes its tint from `brand.stylex.ts` while the kit owns the geometry and opacity.
 - `font`: the families; the sizes `xs` to `xxxl`; `display` and `displayLg` for large numerals and for labels that people read from a distance; the weights `regular` to `semibold`, and `bold` for a wordmark only; the line heights.
 - `space`: `xs` (4px) to `page` (48px).
 - `radius`, and `size` for the control heights, the icon sizes, the sidebar, the top bar, the frame gap, and the content widths. Run `design read kit-density` for the values.

@@ -1,10 +1,10 @@
 import * as stylex from "@stylexjs/stylex";
 
 /**
- * The app's brand: neutral surfaces, text, borders, and the accent. The app owns this
- * file. Semantic tokens in tokens.stylex.ts and the explicit themes in themes.ts read
+ * The app's brand: neutral surfaces, text, borders, the shadow tint, and the accent. The app
+ * owns this file. Semantic tokens in tokens.stylex.ts and the explicit themes in themes.ts read
  * from it. Components never import it.
- * OKLCH keeps perceptual steps even; the hue 260 gives neutrals a slight cool cast.
+ * OKLCH keeps perceptual steps even; the hue 260 gives neutrals and shadows a slight cool cast.
  * Dark neutrals keep chroma near 0.003 so large surfaces read as neutral, not blue.
  *
  * Surface order, from recessed to raised: frame, inset, page, raised, subtle, overlay.
@@ -38,6 +38,7 @@ export const lightBrand = stylex.defineConsts({
   onAccent: "oklch(0.995 0 0)",
   selected: "oklch(0.945 0.028 262)",
   focus: "oklch(0.6 0.19 262)",
+  shadow: "oklch(0.18 0.02 260)",
 });
 
 export const darkBrand = stylex.defineConsts({
@@ -65,4 +66,5 @@ export const darkBrand = stylex.defineConsts({
   onAccent: "oklch(0.15 0.03 262)",
   selected: "oklch(0.26 0.04 262)",
   focus: "oklch(0.74 0.15 262)",
+  shadow: "oklch(0.09 0.01 260)",
 });

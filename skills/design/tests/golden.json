@@ -58,7 +58,10 @@
     {"query": "context leakage in ui copy", "expect": ["ux-writing", "ai-slop-test"]},
     {"query": "emojis in headings", "expect": ["icons", "ai-slop-test"]},
     {"query": "oatmeal terracotta serif", "expect": ["visual-direction", "ai-slop-test"]},
-    {"query": "performative marketing copy", "expect": ["ux-writing", "ai-slop-test"]}
+    {"query": "performative marketing copy", "expect": ["ux-writing", "ai-slop-test"]},
+    {"query": "tinted shadow color", "expect": ["depth", "kit-brand-colors"]},
+    {"query": "clickable accent color on headings", "expect": ["color"]},
+    {"query": "judge color as isolated swatch", "expect": ["color", "dark-theme"]}
   ],
   "paraphrases": [
     {"query": "should this panel slide in or just show up", "expect": ["motion"]},

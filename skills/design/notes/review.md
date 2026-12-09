@@ -30,8 +30,9 @@ Report the findings about details in one Markdown table with the columns `Before
 - Are labels, metadata, and secondary actions quiet enough? [[hierarchy#labels-and-values]]
 - Does spacing show which elements belong together? [[spacing]]
 - Can borders be removed without loss of structure? [[depth#borders]]
-- Do shadows and surfaces follow one elevation model? [[depth#elevation-scale]]
+- Do shadows and surfaces follow one elevation model, with shadows tinted to the surface temperature? [[depth#elevation-scale]]
 - Does the complete screen still have hierarchy in grayscale? [[hierarchy#squint-test]]
+- Does the interactive accent color stay reserved for controls, links, selection, and focus, keeping static headings and decorative icons neutral? [[color#accent-and-semantic-color]]
 
 ## Text And Data
 
