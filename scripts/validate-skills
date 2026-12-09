@@ -21,7 +21,8 @@ design_references=$(
   {
     grep -ohE "$design_pointer" \
       "$repo_root/skills/internal-app/SKILL.md" \
-      "$repo_root"/skills/internal-app/notes/*.md
+      "$repo_root"/skills/internal-app/notes/*.md \
+      "$repo_root/skills/cut-the-slop/SKILL.md"
     grep -rohE "$design_pointer" --include='*.ts' --include='*.tsx' \
       "$design/scripts" \
       "$design/assets/kit/src" \
@@ -141,12 +142,16 @@ rm -rf "$scaffold_root"
 # The kit catalog must have a section or an exclusion for each kit component.
 "$repo_root/scripts/kit-catalog" check
 
+test -f "$repo_root/skills/cut-the-slop/SKILL.md"
+test -f "$repo_root/skills/earn-the-context/SKILL.md"
 test -f "$repo_root/skills/create-data-visualizations/SKILL.md"
 test -f "$repo_root/skills/create-data-visualizations/scripts/chart"
 test -f "$repo_root/sources/aperture.json"
 
 npx --yes skills@1.5.22 use "$repo_root" --skill design >/dev/null
 npx --yes skills@1.5.22 use "$repo_root" --skill internal-app >/dev/null
+npx --yes skills@1.5.22 use "$repo_root" --skill cut-the-slop >/dev/null
+npx --yes skills@1.5.22 use "$repo_root" --skill earn-the-context >/dev/null
 npx --yes skills@1.5.22 use "$repo_root" --skill create-data-visualizations >/dev/null
 install_root=$(mktemp -d)
 trap 'rm -rf "$install_root"' EXIT
@@ -154,12 +159,19 @@ trap 'rm -rf "$install_root"' EXIT
   cd "$install_root"
   npx --yes skills@1.5.22 add "$repo_root" \
     --skill design \
+    --skill cut-the-slop \
+    --skill earn-the-context \
     --agent opencode \
     --copy \
     --yes >/dev/null
 )
 installed_design="$install_root/.agents/skills/design"
+installed_cut_the_slop="$install_root/.agents/skills/cut-the-slop"
+installed_earn_the_context="$install_root/.agents/skills/earn-the-context"
 test -f "$installed_design/SKILL.md"
+test -f "$installed_cut_the_slop/SKILL.md"
+test -f "$installed_earn_the_context/SKILL.md"
+bun "$installed_cut_the_slop/../design/scripts/design" read ai-slop-test --outline >/dev/null
 bun "$installed_design/scripts/design" graph --check >/dev/null
 bun "$installed_design/scripts/design" search "invoice preview" >/dev/null
 bun "$installed_design/scripts/design" read graphite --outline >/dev/null
