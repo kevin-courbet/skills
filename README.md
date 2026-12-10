@@ -103,7 +103,23 @@ Install it for later sessions:
 npx skills add kevin-courbet/skills --skill earn-the-context -y
 ```
 
-`design`, `internal-app`, `cut-the-slop`, and `earn-the-context` are developed in this repository.
+## Close Out (`co`)
+
+Close out a session before closing tabs by committing, merging, and pushing all in-scope work and flagging any blocker.
+
+Load the skill for one session:
+
+```sh
+npx skills use kevin-courbet/skills@co
+```
+
+Install it for later sessions:
+
+```sh
+npx skills add kevin-courbet/skills --skill co -y
+```
+
+`design`, `internal-app`, `cut-the-slop`, `earn-the-context`, and `co` are developed in this repository.
 `create-data-visualizations` is developed in
 [Aperture](https://github.com/kevin-courbet/aperture) and is published here by
 automation. Do not edit its generated distribution copy.

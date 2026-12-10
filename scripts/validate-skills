@@ -144,6 +144,7 @@ rm -rf "$scaffold_root"
 
 test -f "$repo_root/skills/cut-the-slop/SKILL.md"
 test -f "$repo_root/skills/earn-the-context/SKILL.md"
+test -f "$repo_root/skills/co/SKILL.md"
 test -f "$repo_root/skills/create-data-visualizations/SKILL.md"
 test -f "$repo_root/skills/create-data-visualizations/scripts/chart"
 test -f "$repo_root/sources/aperture.json"
@@ -152,6 +153,7 @@ npx --yes skills@1.5.22 use "$repo_root" --skill design >/dev/null
 npx --yes skills@1.5.22 use "$repo_root" --skill internal-app >/dev/null
 npx --yes skills@1.5.22 use "$repo_root" --skill cut-the-slop >/dev/null
 npx --yes skills@1.5.22 use "$repo_root" --skill earn-the-context >/dev/null
+npx --yes skills@1.5.22 use "$repo_root" --skill co >/dev/null
 npx --yes skills@1.5.22 use "$repo_root" --skill create-data-visualizations >/dev/null
 install_root=$(mktemp -d)
 trap 'rm -rf "$install_root"' EXIT
@@ -161,6 +163,7 @@ trap 'rm -rf "$install_root"' EXIT
     --skill design \
     --skill cut-the-slop \
     --skill earn-the-context \
+    --skill co \
     --agent opencode \
     --copy \
     --yes >/dev/null
@@ -168,9 +171,11 @@ trap 'rm -rf "$install_root"' EXIT
 installed_design="$install_root/.agents/skills/design"
 installed_cut_the_slop="$install_root/.agents/skills/cut-the-slop"
 installed_earn_the_context="$install_root/.agents/skills/earn-the-context"
+installed_co="$install_root/.agents/skills/co"
 test -f "$installed_design/SKILL.md"
 test -f "$installed_cut_the_slop/SKILL.md"
 test -f "$installed_earn_the_context/SKILL.md"
+test -f "$installed_co/SKILL.md"
 bun "$installed_cut_the_slop/../design/scripts/design" read ai-slop-test --outline >/dev/null
 bun "$installed_design/scripts/design" graph --check >/dev/null
 bun "$installed_design/scripts/design" search "invoice preview" >/dev/null
